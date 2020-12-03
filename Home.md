@@ -17,3 +17,6 @@
 * Added all scripts from Neko / Oks / Luke
 * Added 3 Examples of Enemy Bases (Hunt Base)
 * Added Falseprophet's Headless Client fix
+
+Notes:
+Notes about how to use scripts are in the scripts themselves as well as the init.sqf in the mission root folder (Main Folder)
