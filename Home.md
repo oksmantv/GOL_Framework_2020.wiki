@@ -1,10 +1,10 @@
 # Changes from original template
 
 ### Enemy:
-* 1. Riflemen get higher chance of carrying LAT
-* 1. Grenadiers & Team Leaders have reduced HE Grenades down to 2 each.
-* 1. CSAT headgear changed to be more realistic
-* 1. NATO LAT changed to Tank DLC standard
+* Riflemen get higher chance of carrying LAT
+* Grenadiers & Team Leaders have reduced HE Grenades down to 2 each.
+* CSAT headgear changed to be more realistic
+* NATO LAT changed to Tank DLC standard
 
 ### Friendly:
 * All units get flashbangs
